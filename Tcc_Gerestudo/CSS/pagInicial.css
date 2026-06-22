@@ -1,0 +1,144 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+:root{
+  --bg:#ffffff;
+  --right-bg:#f3f4f6;
+  --text:#333;
+  --primary:#2563eb;
+  --secondary:#e5e7eb;
+  --card:#ffffff;
+  --left-gradient1:#1d4ed8;
+  --left-gradient2:#2563eb;
+}
+
+body.dark{
+  --bg:#111827;
+  --right-bg:#1f2937;
+  --text:#f9fafb;
+  --primary:#3b82f6;
+  --secondary:#374151;
+  --card:#374151;
+  --left-gradient1:#0f172a;
+  --left-gradient2:#1e3a8a;
+}
+
+body{
+  height:100vh;
+  background:var(--bg);
+  color:var(--text);
+  transition:.3s;
+}
+
+.container{
+  display:flex;
+  height:100%;
+}
+
+.left{
+  flex:1;
+  background:linear-gradient(
+    135deg,
+    var(--left-gradient1),
+    var(--left-gradient2)
+  );
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.right{
+  flex:1;
+  background:var(--right-bg);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+#logosf {
+  margin-top: 180px;
+  margin-bottom: 50px;
+  width: 930px;
+  height: 570px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+
+
+.home-content{
+  width:420px;
+  text-align:center;
+}
+
+.logo-top{
+  width:220px;
+  margin-bottom:25px;
+}
+
+h1{
+  font-size:42px;
+  margin-bottom:16px;
+}
+
+p{
+  font-size:18px;
+  line-height:1.5;
+  margin-bottom:28px;
+}
+
+.buttons{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  margin-bottom:35px;
+}
+
+.btn-primary,
+.btn-secondary{
+  text-decoration:none;
+  padding:14px;
+  border-radius:8px;
+  font-weight:bold;
+  transition:.3s;
+}
+
+.btn-primary{
+  background:var(--primary);
+  color:white;
+}
+
+.btn-secondary{
+  background:var(--secondary);
+  color:var(--text);
+}
+
+.btn-primary:hover,
+.btn-secondary:hover{
+  transform:translateY(-2px);
+}
+
+.features{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+.card{
+  background:var(--card);
+  padding:18px;
+  border-radius:12px;
+  box-shadow:0 8px 18px rgba(0,0,0,.08);
+}
+
+.theme-toggle{
+  position:absolute;
+  top:20px;
+  right:20px;
+  font-size:24px;
+  cursor:pointer;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="../CSS/TelaCadastro.css">
+</head>
+<body>
+
+  <div class="theme-toggle" id="themeToggle">🌙</div>
+
+  <div class="container">
+    <div class="form-container">
+
+      <img src="../Imagens/logocompletasemfundo.png" id="logocmp" class="logo-top" alt="Logo">
+
+      <h2>Criar conta</h2>
+
+      <form id="registerForm" action="../cadastro.php" method="POST">
+
+        <label>Nome completo</label>
+        <div class="input-group">
+          <input type="text" name="nome" placeholder="Digite seu nome" required>
+        </div>
+
+        <label>CPF</label>
+        <div class="input-group">
+          <input type="text"  name="cpf" placeholder="Digite seu CPF" required>
+        </div>
+
+        <label>E-mail</label>
+        <div class="input-group">
+          <input type="email" name="email" placeholder="Digite seu email" required>
+        </div>
+
+        <label>Senha</label>
+        <div class="input-group">
+          <input type="password"  name="senha" id="senha" placeholder="Crie uma senha" required>
+          <span id="toggleSenha">👁️‍🗨️</span>
+        </div>
+
+        <button type="submit" id="btnCadastro">
+          Cadastrar
+        </button>
+
+        <p class="signup">
+          Já possui conta? <a href="TelaLogin.html">Entrar</a>
+        </p>
+
+      </form>
+    </div>
+  </div>
+
+  <script src="../JS/TelaCadastro.js"></script>
+</body>
+</html>

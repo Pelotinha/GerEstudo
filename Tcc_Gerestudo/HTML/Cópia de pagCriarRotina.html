@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gerestudo - Criar rotina</title>
+    <link rel="stylesheet" href="../CSS/pagCriarRotina.css">
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="theme-toggle">
+        ☀️
+    </div>
+
+    <div class="container">
+
+        <div class="logo">
+            <img src="../Imagens/logocompletaclara.png" alt="">
+        </div>
+
+        <div class="titulo">
+            <h1>Criar rotina de estudos</h1>
+            <p>Organize seus horários e alcance seus objetivos.</p>
+        </div>
+
+        <div class="form-card">
+
+            <label>Matéria</label>
+            <input type="text" id="materia" placeholder="Ex: Matemática">
+
+            <label>Dia da semana</label>
+            <select id="dia">
+                <option>Selecione o dia</option>
+                <option>Segunda-feira</option>
+                <option>Terça-feira</option>
+                <option>Quarta-feira</option>
+                <option>Quinta-feira</option>
+                <option>Sexta-feira</option>
+                <option>Sábado</option>
+                <option>Domingo</option>
+            </select>
+
+            <div class="horarios">
+
+                <div>
+                    <label>Horário inicial</label>
+                    <input type="time" id="inicio">
+                </div>
+
+                <div>
+                    <label>Horário final</label>
+                    <input type="time" id="fim">
+                </div>
+
+            </div>
+
+            <label>Objetivo da sessão (opcional)</label>
+            <textarea id="objetivo"
+            placeholder="Ex: Revisão de funções, exercícios, teoria..."></textarea>
+
+            <button id="adicionar">
+                <i class="fa-solid fa-plus"></i>
+                Adicionar à rotina
+            </button>
+
+        </div>
+
+        <h2 class="subtitulo">Minha rotina</h2>
+
+        <div id="listaRotina">
+
+        </div>
+
+    </div>
+
+<script src="../JS/pagCriarRotina.js"></script>
+</body>
+</html>

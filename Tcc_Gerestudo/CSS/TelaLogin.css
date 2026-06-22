@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* =======================
+   TEMA PADRÃO (CLARO)
+======================= */
+:root {
+  --bg: #ffffff;
+  --right-bg: #f3f4f6;
+  --text: #333333;
+  --label: #555555;
+  --input-bg: #ffffff;
+  --border: #d1d5db;
+  --primary: #2563eb;
+  --left-gradient1: #1d4ed8;
+  --left-gradient2: #2563eb;
+}
+
+/* =======================
+   TEMA ESCURO
+======================= */
+body.dark {
+  --bg: #111827;
+  --right-bg: #1f2937;
+  --text: #f9fafb;
+  --label: #d1d5db;
+  --input-bg: #374151;
+  --border: #4b5563;
+  --primary: #3b82f6;
+  --left-gradient1: #0f172a;
+  --left-gradient2: #1e3a8a;
+}
+
+/* =======================
+   BASE
+======================= */
+body {
+  height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  transition: all 0.3s ease;
+}
+
+.container {
+  display: flex;
+  height: 100%;
+}
+
+/* LADO ESQUERDO */
+.left {
+  flex: 1;
+  background: linear-gradient(
+    135deg,
+    var(--left-gradient1),
+    var(--left-gradient2)
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+#logosf {
+  margin-top: 180px;
+  margin-bottom: 50px;
+  width: 930px;
+  height: 570px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.logo-box img {
+  width: 120px;
+}
+
+/* BOTÃO DE TEMA */
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+  font-size: 24px;
+  color: var(--text);
+  transition: transform 0.2s ease;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* LADO DIREITO */
+.right {
+  flex: 1;
+  background: var(--right-bg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.form-container {
+  width: 320px;
+  text-align: left;
+}
+
+.logo-top {
+  width: 230px;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--text);
+}
+
+/* INPUTS */
+label {
+  font-size: 14px;
+  color: var(--label);
+}
+
+.input-group {
+  position: relative;
+  margin: 8px 0 16px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--input-bg);
+  color: var(--text);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+  border-color: var(--primary);
+}
+
+.input-group span {
+  position: absolute;
+  right: 10px;
+  top: 12px;
+  cursor: pointer;
+  color: var(--label);
+}
+
+/* LINKS */
+.forgot {
+  display: block;
+  margin-bottom: 16px;
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* BOTÃO */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: all 0.3s ease;
+}
+
+button.active {
+  opacity: 1;
+}
+
+/* CADASTRO */
+.signup {
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.signup a {
+  color: var(--primary);
+  text-decoration: none;
+}
