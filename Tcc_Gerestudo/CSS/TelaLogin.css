@@ -190,3 +190,16 @@ button.active {
   color: var(--primary);
   text-decoration: none;
 }
+.erro {
+  display: none;
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0 16px;
+  border-radius: 8px;
+  background: #ffe5e5;
+  border: 1px solid #ffb3b3;
+  color: #c62828;
+  font-size: 14px;
+  text-align: center;
+  font-weight: bold;
+}

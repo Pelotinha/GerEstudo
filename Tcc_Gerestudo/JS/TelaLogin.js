@@ -57,3 +57,18 @@ inputs.forEach(input => {
 form.addEventListener("submit", () => {
   btn.disabled = true;
 });
+const parametros = new URLSearchParams(window.location.search);
+
+if (parametros.get("erro") === "1") {
+
+  const mensagem = document.getElementById("mensagemErro");
+
+  mensagem.textContent = "E-mail ou senha incorretos.";
+  mensagem.style.display = "block";
+
+}
+inputs.forEach(input => {
+  input.addEventListener("input", () => {
+    document.getElementById("mensagemErro").style.display = "none";
+  });
+});

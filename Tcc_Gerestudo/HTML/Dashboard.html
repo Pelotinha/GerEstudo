@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GerEstudo</title>
+<link rel="stylesheet" href="../CSS/Dashboard.css">
+</head>
+<body>
+<div class="layout">
+<!-- MENU LATERAL -->
+<aside class="menu">
+<h1>📚 GerEstudo</h1>
+<nav>
+<button>🏠 Dashboard</button>
+<button onclick="abrirTarefas()">
+📝 Minhas tarefas
+</button>
+<button onclick="abrirCriar()">
+➕ Criar tarefa
+</button>
+<button>
+📅 Calendário
+</button>
+<button>
+📈 Desempenho
+</button>
+<button>
+⚙ Configurações
+</button>
+</nav>
+</aside>
+<!-- CONTEÚDO -->
+<main>
+<header>
+<div>
+<h2>
+Olá, Pedro 👋
+</h2>
+<p>
+Organize seus estudos e alcance seus objetivos.
+</p>
+</div>
+<div class="perfil">
+👤 Pedro
+</div>
+</header>
+<section class="cards">
+<div class="card">
+<h3>🔥 Sequência</h3>
+<strong>
+7 dias
+</strong>
+</div>
+<div class="card">
+<h3>⏱ Estudado</h3>
+<strong>
+12h30
+</strong>
+</div>
+<div class="card">
+<h3>✅ Concluídas</h3>
+<strong id="totalConcluidas">
+18
+</strong>
+</div>
+</section>
+<!-- PRÓXIMA TAREFA -->
+<section class="box">
+<h2>
+📌 Próxima tarefa
+</h2>
+<div id="proxima">
+<h3>
+Matemática
+</h3>
+<p>
+Lista de exercícios ENEM
+</p>
+<button>
+Começar estudo
+</button>
+</div>
+</section>
+<!-- TAREFAS -->
+<section class="box">
+<div class="titulo">
+<h2>
+📝 Minhas tarefas
+</h2>
+<button onclick="abrirCriar()">
++ Nova tarefa
+</button>
+</div>
+<div id="listaTarefas">
+</div>
+</section>
+<!-- ROTINA -->
+<section class="box">
+<h2>
+📅 Minha semana
+</h2>
+<div class="semana">
+<div>
+SEG
+<br>
+📐 Matemática
+<br>
+1h30
+</div>
+<div>
+TER
+<br>
+⚛ Física
+<br>
+1h
+</div>
+<div>
+QUA
+<br>
+🧪 Química
+<br>
+2h
+</div>
+<div>
+QUI
+<br>
+📖 História
+<br>
+1h
+</div>
+<div>
+SEX
+<br>
+✍ Redação
+<br>
+1h
+</div>
+</div>
+</section>
+<!-- CRONÔMETRO -->
+<section class="box">
+<h2>
+⏱ Cronômetro de estudo
+</h2>
+<div class="timer" id="timer">
+00:00:00
+</div>
+<button onclick="iniciarTimer()">
+Iniciar
+</button>
+<button onclick="pararTimer()">
+Finalizar
+</button>
+</section>
+<!-- MODAL CRIAR -->
+<div class="modal" id="modal">
+<div class="janela">
+<h2>
+Nova tarefa
+</h2>
+<input id="titulo"
+placeholder="Nome da tarefa">
+<input id="materia"
+placeholder="Matéria">
+<input id="tempo"
+placeholder="Tempo (minutos)">
+<button onclick="salvarTarefa()">
+Salvar
+</button>
+<button onclick="fecharModal()">
+Cancelar
+</button>
+</div>
+</div>
+</main>
+</div>
+<script src="../JS/Dashboard.js"></script>
+</body>
+</html>
